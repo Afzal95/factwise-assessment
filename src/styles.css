@@ -1,0 +1,124 @@
+:root {
+  --bg: #f4f6f8;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --accent: #2563eb;
+  --glass: rgba(255, 255, 255, 0.6);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+  background: var(--bg);
+  color: #111827;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  padding: 18px;
+}
+
+.app-main {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.input-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f3f4f6;
+  padding: 8px 10px;
+  border-radius: 8px;
+  min-width: 220px;
+}
+
+.input-search input {
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: 14px;
+}
+
+button.btn {
+  background: var(--accent);
+  color: white;
+  border: 0;
+  padding: 8px 10px;
+  border-radius: 8px;
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+select.select {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #e6e9ef;
+  background: white;
+}
+
+.grid-wrapper {
+  height: 640px;
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  padding: 8px;
+}
+
+.ag-theme-alpine .ag-header {
+  background: linear-gradient(180deg, #ffffff, #fbfdff);
+}
+
+.ag-theme-alpine .ag-root-wrapper {
+  border-radius: 6px;
+}
+
+/* Stats overview */
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.stat-card h4 {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.stat-value {
+  margin: 8px 0 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--accent);
+}
